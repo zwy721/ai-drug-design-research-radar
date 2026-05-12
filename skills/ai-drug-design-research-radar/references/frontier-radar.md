@@ -1,0 +1,190 @@
+# Frontier Radar Reference
+
+## Default Topic Taxonomy
+
+Prioritize these AI drug design and AI4Science directions:
+
+1. Protein design: sequence design, inverse folding, structure-conditioned generation, fold design, function-conditioned generation, protein stability, enzyme design.
+2. Protein language models: sequence embeddings, masked modeling, autoregressive protein generation, structure-aware PLMs, function prediction, variant effect prediction.
+3. Protein structure and complex modeling: monomer/multimer prediction, conformational ensembles, protein-ligand/protein-protein interactions, flexibility and dynamics.
+4. Small molecule generation: graph/string/3D molecule generation, scaffold hopping, fragment linking, constrained optimization, synthesizability-aware generation.
+5. Structure-based drug design: docking, binding pose prediction, scoring functions, ligand-protein co-design, generative docking, pocket-conditioned generation.
+6. Virtual screening: hit identification, active learning loops, assay prediction, zero-shot screening, library triage, uncertainty-aware ranking.
+7. Pocket and binding-site discovery: pocket detection, cryptic pocket mining, residue-level binding prediction, druggability estimation.
+8. Peptide design: cyclic peptides, macrocycles, cell-penetrating peptides, antimicrobial peptides, peptide-protein binding, stability/developability constraints.
+9. Antibody and nanobody design: CDR generation, affinity maturation, developability, humanization, specificity, immunogenicity, antigen-antibody co-design.
+10. Molecular property and ADMET prediction: toxicity, solubility, permeability, metabolism, off-target risk, multi-task learning, uncertainty.
+11. Biomedical multimodal foundation models: text, assays, omics, molecule graphs, protein sequences, structures, images, EHR or literature.
+12. Scientific agents and automated discovery: literature agents, experiment planning, tool-using LLMs, hypothesis generation, closed-loop optimization.
+
+## Transferable AI Topics
+
+Track general AI/ML work when it can plausibly transfer:
+
+1. LLM reasoning and test-time scaling: planning, tree search, verifier-guided reasoning, self-consistency, debate, reflection.
+2. Agentic systems: tool use, retrieval, code execution, experiment orchestration, autonomous literature review, lab automation interfaces.
+3. Search and optimization: MCTS, evolutionary search, Bayesian optimization, active learning, bandits, RL, preference optimization.
+4. Diffusion and flow matching: generative modeling for molecules, proteins, conformers, trajectories, conditional design.
+5. Multimodal foundation models: text-structure-graph-sequence alignment, retrieval-augmented generation, instruction tuning.
+6. Geometric deep learning: SE(3)/E(3)-equivariant models, graph transformers, neural fields, 3D diffusion, contact maps.
+7. Robustness and uncertainty: OOD detection, calibration, conformal prediction, data leakage checks, benchmark contamination.
+8. Efficient inference and training: adapters, LoRA, distillation, token pruning, long-context models, retrieval, sparse attention.
+9. Synthetic data and weak supervision: simulated assays, docking labels, active learning acquisition, label-noise robust training.
+
+For each transferable AI candidate, write an AI-to-drug-design transfer note:
+
+- Transferable component: model, loss, search strategy, agent workflow, benchmark protocol, or evaluation idea.
+- Required adaptation: molecular graphs, protein sequences, 3D coordinates, equivariance, assay noise, wet-lab constraints, synthesizability, safety.
+- Candidate task: molecule generation, protein design, antibody optimization, virtual screening, pocket detection, ADMET prediction, literature agent.
+- First validation: smallest public dataset or benchmark that can test the transfer.
+- Risk: data leakage, docking artifacts, unrealistic molecules, weak novelty, compute cost, assay mismatch, wet-lab validation gap.
+
+## Query Expansion
+
+Core search phrases:
+
+- AI drug design foundation model
+- protein design generative model
+- protein language model drug discovery
+- small molecule generation diffusion model
+- flow matching molecular generation
+- structure-based drug design deep learning
+- protein pocket detection foundation model
+- virtual screening deep learning benchmark
+- antibody design language model
+- peptide design generative model
+- drug target interaction prediction foundation model
+- molecular property prediction foundation model
+- ligand protein docking deep learning
+- protein ligand co-design
+- geometric deep learning drug discovery
+- AI4Science foundation model drug discovery
+- autonomous scientific discovery agent drug design
+
+Transfer search phrases:
+
+- LLM agent scientific discovery drug design
+- test time scaling scientific reasoning
+- search augmented language model scientific discovery
+- reinforcement learning molecular optimization
+- active learning virtual screening
+- uncertainty estimation molecular property prediction
+- diffusion model protein generation
+- flow matching protein design
+- equivariant transformer molecular modeling
+- retrieval augmented generation biomedical literature
+- multimodal foundation model molecule protein text
+- long context language model literature review AI4Science
+
+Source-specific query examples:
+
+- arXiv: `protein design foundation model site:arxiv.org`
+- bioRxiv: `protein language model drug discovery site:biorxiv.org`
+- ChemRxiv: `molecular generation diffusion model site:chemrxiv.org`
+- OpenReview: `AI drug design foundation model site:openreview.net`
+- GitHub: `protein design generative model GitHub`
+- Hugging Face: `protein language model drug discovery site:huggingface.co`
+
+## Exclusion and Downranking
+
+Downrank by default:
+
+- Pure wet-lab papers without an AI/modeling method.
+- Papers with only docking-score improvements and no robust validation.
+- Molecule generation papers that ignore synthesizability, novelty, property tradeoffs, or assay relevance.
+- Biomedical LLM papers with no concrete drug-discovery or AI4Science adaptation path.
+- Closed demos without paper, code, data, model card, or reproducible benchmark unless the trend signal is exceptional.
+
+Flag but do not automatically exclude:
+
+- Dual-use biological design topics.
+- Claims about clinical efficacy or therapeutic impact without experimental validation.
+- Benchmarks with likely train/test leakage, near-duplicate proteins/molecules, or contaminated language-model pretraining.
+
+## Scoring Rubric
+
+Score each item from 0-10:
+
+- Novelty: new task, method, dataset, benchmark, or strong reframing.
+- Technical depth: model/algorithm contribution beyond engineering assembly.
+- Scientific relevance: realistic chemistry/biology constraints and meaningful tasks.
+- Evidence: benchmark quality, ablations, retrospective/experimental validation, generalization tests.
+- Reproducibility: code/data/model weights, clear setup, standard benchmarks.
+- Trend signal: strong lab/company, fast GitHub activity, venue signal, benchmark adoption.
+- Transferability: clear path from broader AI to drug-discovery constraints.
+- User fit: matches requested focus and time window.
+
+Interpretation:
+
+- 9-10: read immediately; possible research anchor.
+- 7-8: strong candidate; compare with nearby work.
+- 5-6: useful background or baseline.
+- below 5: mention only if it fills a gap.
+
+## Research Idea Template
+
+For each proposed idea, include:
+
+- Problem: unresolved gap.
+- Hypothesis: testable claim.
+- Method sketch: model, data, training, search, and evaluation plan.
+- Datasets: likely public datasets or construction plan.
+- Baselines: recent foundation models, task models, docking/physics baselines, classical methods if relevant.
+- Metrics: task metrics plus uncertainty, generalization, novelty, diversity, synthesizability, compute, or calibration metrics.
+- Expected contribution: why this could be publishable.
+- Risk: data leakage, compute, weak novelty, benchmark artifacts, assay transfer, wet-lab validation.
+- First experiment: smallest experiment that can falsify or support the idea.
+
+## Suggested Benchmarks and Data Sources
+
+Use task-appropriate benchmarks; verify current status before citing:
+
+- Molecules/properties: MoleculeNet, Therapeutics Data Commons, ChEMBL, PubChem, BindingDB, ZINC, Enamine REAL, GuacaMol, MOSES.
+- Structure-based design: PDBbind, CrossDocked, Binding MOAD, DUD-E, LIT-PCBA, CASF, PoseBusters.
+- Proteins: UniProt, RCSB PDB, AlphaFold DB, ProteinGym, PEER, CATH, SCOPe, EC/GO benchmarks.
+- Antibodies: SAbDab, OAS, Observed Antibody Space, antibody-antigen structure datasets.
+- Peptides: DBAASP, SATPdb, APD, CPPsite, peptide-binding datasets.
+- General AI4Science: Open Catalyst, MatBench, Materials Project, PubMed/PMC, Semantic Scholar, OpenAlex.
+
+## Weekly Radar Template
+
+```text
+Weekly takeaways
+- Trend 1
+- Trend 2
+- Trend 3
+
+Ranked candidates
+| Rank | Title/Project | Source/Date | Task | Data/Modality | Contribution | Code/Data | Score | Why it matters |
+
+Top 3 deep dives
+1. Title
+   - Core problem:
+   - Method:
+   - Evidence:
+   - Limitations:
+   - Extension:
+
+AI-to-drug-design transfer notes
+- Paper/project:
+- Transferable component:
+- Required adaptation:
+- Candidate datasets/benchmarks:
+- First experiment:
+- Risk:
+
+5 publishable research ideas
+1. Idea name
+   - Problem:
+   - Hypothesis:
+   - Method:
+   - Datasets/Metrics:
+   - Baselines:
+   - First experiment:
+
+Next reading queue
+- Paper/project 1
+- Paper/project 2
+```
+
+For related work, group by method family rather than chronology unless the user asks for historical development.

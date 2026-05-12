@@ -1,0 +1,74 @@
+---
+name: ai-drug-design-research-radar
+description: Track, retrieve, screen, and synthesize research frontiers for AI drug design and AI4Science, including protein design, small molecule generation, peptide and antibody design, protein pocket discovery, virtual screening, protein language models, structure-based drug design, molecular property prediction, and transferable AI methods from LLMs, agents, search, multimodal learning, diffusion, flow matching, reinforcement learning, geometric deep learning, and foundation models. Use when Codex is asked to search recent papers, arXiv, bioRxiv, ChemRxiv, OpenReview, GitHub projects, Papers with Code, Hugging Face models/datasets, benchmarks, leaderboards, or conference/workshop programs; build daily or weekly research radar reports; compare AI4Science papers; identify high-potential research directions; prepare related work; or propose publishable drug-discovery research ideas.
+metadata:
+  short-description: Track AI drug design and AI4Science frontiers
+---
+
+# AI Drug Design Research Radar
+
+## Scope
+
+Track AI methods and open-source systems for drug discovery and molecular/protein science:
+
+- Protein design, inverse folding, structure generation, sequence-structure-function modeling.
+- Protein language models, protein foundation models, protein representation learning.
+- Small molecule generation, molecular property prediction, molecular optimization, retrosynthesis-aware design.
+- Peptide design, antibody design, nanobody design, affinity maturation, developability optimization.
+- Protein pocket discovery, binding-site prediction, docking, virtual screening, scoring functions, drug-target interaction prediction.
+- Structure-based drug design, generative docking, ligand-protein co-design, geometric deep learning.
+- Multimodal biomedical foundation models that combine sequence, structure, text, assay data, omics, images, graphs, or literature.
+- AI4Science methods that plausibly transfer into drug discovery: LLM reasoning, agentic search, retrieval, active learning, Bayesian optimization, reinforcement learning, diffusion, flow matching, equivariant networks, world models, test-time scaling, uncertainty, robustness, and scientific foundation models.
+
+When a general AI or CV/NLP/ML paper is included, require an explicit adaptation hypothesis for AI drug design or AI4Science before ranking it highly.
+
+For detailed topic taxonomy, keyword sets, scoring rubrics, and output templates, read `references/frontier-radar.md` when producing a radar report, transfer scan, related work section, or research plan.
+
+## Workflow
+
+1. Clarify or infer the research focus: modality, task, molecule/protein family, time window, desired output depth, and whether to include broader AI-transfer papers.
+2. Search current sources when freshness matters: arXiv, bioRxiv, ChemRxiv, OpenReview, conference pages, publisher pages, GitHub, Papers with Code, Hugging Face, benchmark leaderboards, and dataset/model pages.
+3. Use query expansion from the reference file. Combine domain terms with general AI terms because high-impact methods often appear first in ML/NLP/CV venues.
+4. Prefer primary or near-primary sources: paper pages, official repositories, project pages, benchmark pages, model cards, and dataset pages.
+5. Filter for relevance, freshness, reproducibility, scientific validity, open-source availability, benchmark strength, and plausible biological or chemical impact.
+6. Score candidates using novelty, technical depth, biological/chemical relevance, evidence quality, reproducibility, trend signal, transferability, and user fit.
+7. Produce a compact synthesis first, then deeper notes for top items.
+8. Convert the frontier scan into actionable research ideas: problem, hypothesis, method, datasets, metrics, baselines, risks, and first experiment.
+
+## Source Priorities
+
+Prefer primary sources:
+
+- Papers: arXiv, bioRxiv, ChemRxiv, Nature/Science/Cell family, NeurIPS, ICML, ICLR, AAAI, KDD, ACL/EMNLP, RECOMB, ISMB, ACS, RSC, IEEE/ACM pages, OpenReview, author project pages.
+- Code: official GitHub repositories before third-party reimplementations.
+- Benchmarks: Papers with Code, Therapeutics Data Commons, CASP, CAMEO, Docking/VS benchmarks, Open Catalyst, MoleculeNet, PEER, ProteinGym, CASP/CAMEO-related leaderboards, official competition pages.
+- Model/data hubs: Hugging Face, Zenodo, Figshare, institutional model pages, EMBL-EBI, RCSB PDB, AlphaFold DB, UniProt, ChEMBL, PubChem, BindingDB, PDBbind, MOAD, ZINC, Enamine REAL.
+
+When using web results, cite links in the final answer. For claims about the latest work, verify dates and prefer the most recent authoritative page.
+
+## Report Modes
+
+Choose a mode based on the user request:
+
+- Daily radar: 5-8 items from the last 1-3 days, concise trend notes.
+- Weekly radar: 10-15 items from the last 7-14 days, ranked with scores and research ideas.
+- Monthly scan: 15-25 items from the last month, grouped by protein, molecule, antibody/peptide, screening, and AI-transfer.
+- Deep dive: 1-5 papers/projects, method and experiment analysis, limitations, reproducibility plan.
+- Related work: grouped by problem family, with comparison table and narrative gaps.
+- Transfer scan: recent general AI/ML work ranked only when it has a concrete path into AI drug design.
+- Idea generation: 5 publishable research ideas for high-impact AI4Science/drug-discovery papers.
+
+## Output Rules
+
+Prefer Chinese if the user writes Chinese. Keep English paper titles unchanged.
+
+For radar reports, include:
+
+- Executive summary: 3-5 bullets on frontier movement.
+- Ranked table: title/project, source/date, task, data/modality, contribution, code/data status, score, why it matters.
+- Top picks: 3 deeper analyses with method, experiments, limitations, and extension ideas.
+- AI-transfer notes when general AI papers are included: transferable component, required adaptation, likely datasets/benchmarks, first validation, and risk.
+- Research ideas: 5 concrete ideas with hypothesis, method sketch, datasets, metrics, baselines, risk, and first experiment.
+- Reading queue: essential papers/projects to read next.
+
+Avoid biomedical overclaiming. Distinguish verified source facts from inference. Flag wet-lab validation, data leakage, benchmark saturation, docking-score artifacts, and assay-transfer risk.
