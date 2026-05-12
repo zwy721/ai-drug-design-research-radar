@@ -2,7 +2,7 @@ interface:
   display_name: "AI Drug Design Research Radar"
   short_description: "Track AI4Science drug design frontiers"
   brand_color: "#2563EB"
-  default_prompt: "Use $ai-drug-design-research-radar to build a weekly AI drug design research radar."
+  default_prompt: "Use $ai-drug-design-research-radar to build a Chinese weekly AI drug design research radar."
 
 policy:
   allow_implicit_invocation: true

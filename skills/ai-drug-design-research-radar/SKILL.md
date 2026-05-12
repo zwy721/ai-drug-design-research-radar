@@ -1,6 +1,6 @@
 ---
 name: ai-drug-design-research-radar
-description: Track, retrieve, screen, and synthesize research frontiers for AI drug design and AI4Science, including protein design, small molecule generation, peptide and antibody design, protein pocket discovery, virtual screening, protein language models, structure-based drug design, molecular property prediction, and transferable AI methods from LLMs, agents, search, multimodal learning, diffusion, flow matching, reinforcement learning, geometric deep learning, and foundation models. Use when Codex is asked to search recent papers, arXiv, bioRxiv, ChemRxiv, OpenReview, GitHub projects, Papers with Code, Hugging Face models/datasets, benchmarks, leaderboards, or conference/workshop programs; build daily or weekly research radar reports; compare AI4Science papers; identify high-potential research directions; prepare related work; or propose publishable drug-discovery research ideas.
+description: Track, retrieve, screen, and synthesize AI drug design and AI4Science frontiers, including protein design, small molecules, peptides, antibodies, pocket discovery, virtual screening, protein language models, structure-based design, molecular property prediction, and transferable AI methods from LLMs, agents, search, diffusion, flow matching, RL, geometric deep learning, and foundation models. Use for recent paper/project scans, weekly research radars, related work, publishable research ideas, Reading Queue selection, Markdown-prompted paper notes, and Obsidian daily-journal literature notes.
 metadata:
   short-description: Track AI drug design and AI4Science frontiers
 ---
@@ -24,6 +24,8 @@ When a general AI or CV/NLP/ML paper is included, require an explicit adaptation
 
 For detailed topic taxonomy, keyword sets, scoring rubrics, and output templates, read `references/frontier-radar.md` when producing a radar report, transfer scan, related work section, or research plan.
 
+For Reading Queue selection, paper-note generation, or Obsidian daily-journal writing, read `references/obsidian-literature-notes.md`.
+
 ## Workflow
 
 1. Clarify or infer the research focus: modality, task, molecule/protein family, time window, desired output depth, and whether to include broader AI-transfer papers.
@@ -34,6 +36,7 @@ For detailed topic taxonomy, keyword sets, scoring rubrics, and output templates
 6. Score candidates using novelty, technical depth, biological/chemical relevance, evidence quality, reproducibility, trend signal, transferability, and user fit.
 7. Produce a compact synthesis first, then deeper notes for top items.
 8. Convert the frontier scan into actionable research ideas: problem, hypothesis, method, datasets, metrics, baselines, risks, and first experiment.
+9. When the user selects papers from a Reading Queue, retrieve primary sources, follow any user-provided Markdown prompt, generate literature notes, and save them to the configured Obsidian daily journal path when requested.
 
 ## Source Priorities
 
@@ -57,10 +60,12 @@ Choose a mode based on the user request:
 - Related work: grouped by problem family, with comparison table and narrative gaps.
 - Transfer scan: recent general AI/ML work ranked only when it has a concrete path into AI drug design.
 - Idea generation: 5 publishable research ideas for high-impact AI4Science/drug-discovery papers.
+- Literature note: selected Reading Queue items turned into paper introductions, summaries, critiques, and research-use notes in Obsidian-compatible Markdown.
+- Obsidian journal update: append selected paper notes into the daily journal at `/Users/zhiwuyua/Documents/大四/obsidian/daily/journal/{YYYY.M}/{YYYY.M.D}.md`, using the current local date unless the user specifies another date.
 
 ## Output Rules
 
-Prefer Chinese if the user writes Chinese. Keep English paper titles unchanged.
+Default to Chinese for summaries, analysis, tables, research ideas, and recommendations. Use English only when the user explicitly requests English. Keep English paper titles, benchmark names, model names, dataset names, and repository names unchanged.
 
 For radar reports, include:
 
