@@ -29,7 +29,7 @@ For Reading Queue selection, paper-note generation, or Obsidian daily-journal wr
 ## Workflow
 
 1. Clarify or infer the research focus: modality, task, molecule/protein family, time window, desired output depth, and whether to include broader AI-transfer papers.
-2. Search current sources when freshness matters: arXiv, bioRxiv, ChemRxiv, OpenReview, conference pages, publisher pages, GitHub, Papers with Code, Hugging Face, benchmark leaderboards, and dataset/model pages.
+2. Search current sources when freshness matters: arXiv, bioRxiv, medRxiv, ChemRxiv, Research Square, OpenReview, conference pages, publisher pages, GitHub, Papers with Code, Hugging Face, benchmark leaderboards, and dataset/model pages. Do not rely on arXiv alone for biomedical or chemistry topics.
 3. Use query expansion from the reference file. Combine domain terms with general AI terms because high-impact methods often appear first in ML/NLP/CV venues.
 4. Prefer primary or near-primary sources: paper pages, official repositories, project pages, benchmark pages, model cards, and dataset pages.
 5. Filter for relevance, freshness, reproducibility, scientific validity, open-source availability, benchmark strength, and plausible biological or chemical impact.
@@ -42,7 +42,11 @@ For Reading Queue selection, paper-note generation, or Obsidian daily-journal wr
 
 Prefer primary sources:
 
-- Papers: arXiv, bioRxiv, ChemRxiv, Nature/Science/Cell family, NeurIPS, ICML, ICLR, AAAI, KDD, ACL/EMNLP, RECOMB, ISMB, ACS, RSC, IEEE/ACM pages, OpenReview, author project pages.
+- Preprints: arXiv, bioRxiv, medRxiv, ChemRxiv, Research Square, SSRN, Preprints.org.
+- High-priority journals and publishers: Nature Machine Intelligence, Nature Computational Science, Nature Communications, Nature Methods, Nature Biotechnology, Nature Biomedical Engineering, Nature Chemical Biology, Nature Medicine, Science, Science Advances, Cell, Cell Systems, Cell Reports Methods, Patterns, Briefings in Bioinformatics, Bioinformatics, Nucleic Acids Research, Journal of Chemical Information and Modeling, Journal of Medicinal Chemistry, Chemical Science, Digital Discovery, Machine Learning: Science and Technology, PNAS, PLoS Computational Biology, IEEE/ACM TCBB.
+- Venues and proceedings: NeurIPS, ICML, ICLR, AAAI, KDD, ACL/EMNLP, RECOMB, ISMB, ACM-BCB, OpenReview, CVPR/ICCV/ECCV when methods transfer clearly to AI4Science.
+- Publisher pages: Nature Portfolio, Science/AAAS, Cell Press, ACS Publications, RSC Publishing, Oxford Academic, PLOS, PNAS, Springer, Wiley, Elsevier/ScienceDirect, IEEE, ACM.
+- Author/project pages: lab websites, institutional pages, official project pages, and author-maintained repositories.
 - Code: official GitHub repositories before third-party reimplementations.
 - Benchmarks: Papers with Code, Therapeutics Data Commons, CASP, CAMEO, Docking/VS benchmarks, Open Catalyst, MoleculeNet, PEER, ProteinGym, CASP/CAMEO-related leaderboards, official competition pages.
 - Model/data hubs: Hugging Face, Zenodo, Figshare, institutional model pages, EMBL-EBI, RCSB PDB, AlphaFold DB, UniProt, ChEMBL, PubChem, BindingDB, PDBbind, MOAD, ZINC, Enamine REAL.

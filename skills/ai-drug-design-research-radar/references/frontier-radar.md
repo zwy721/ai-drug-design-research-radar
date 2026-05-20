@@ -80,10 +80,45 @@ Source-specific query examples:
 
 - arXiv: `protein design foundation model site:arxiv.org`
 - bioRxiv: `protein language model drug discovery site:biorxiv.org`
+- medRxiv: `drug discovery foundation model site:medrxiv.org`
 - ChemRxiv: `molecular generation diffusion model site:chemrxiv.org`
+- Research Square: `AI drug design foundation model site:researchsquare.com`
 - OpenReview: `AI drug design foundation model site:openreview.net`
 - GitHub: `protein design generative model GitHub`
 - Hugging Face: `protein language model drug discovery site:huggingface.co`
+
+High-priority journal and publisher query examples:
+
+- Nature Machine Intelligence: `AI drug design foundation model site:nature.com/articles/s42256`
+- Nature Computational Science: `protein design machine learning site:nature.com/articles/s43588`
+- Nature Communications: `molecular generation drug discovery site:nature.com/articles/s41467`
+- Nature Methods: `protein language model site:nature.com/articles/s41592`
+- Nature Biotechnology: `drug discovery AI foundation model site:nature.com/articles/s41587`
+- Nature Medicine: `AI drug discovery site:nature.com/articles/s41591`
+- Nature Chemical Biology: `chemical biology machine learning drug discovery site:nature.com/articles/s41589`
+- JCIM: `molecular generation drug design site:pubs.acs.org/journal/jcisd8`
+- Journal of Medicinal Chemistry: `AI drug design site:pubs.acs.org/journal/jmcmar`
+- Chemical Science: `molecular generation machine learning site:pubs.rsc.org`
+- Digital Discovery: `AI drug discovery site:pubs.rsc.org`
+- Bioinformatics: `protein language model drug discovery site:academic.oup.com/bioinformatics`
+- Nucleic Acids Research: `protein language model site:academic.oup.com/nar`
+- Cell Systems / Patterns / Cell Reports Methods: `AI drug discovery site:cell.com`
+- PLOS Computational Biology: `drug discovery machine learning site:journals.plos.org/ploscompbiol`
+- PNAS: `AI drug discovery site:pnas.org`
+
+Common abbreviation expansion:
+
+- NMI -> Nature Machine Intelligence
+- NCS -> Nature Computational Science
+- NC -> Nature Communications
+- NM -> Nature Methods when the context is methods; Nature Medicine when the context is clinical/biomedical medicine. If ambiguous, search both.
+- NBiotech -> Nature Biotechnology
+- NBE -> Nature Biomedical Engineering
+- NCB -> Nature Chemical Biology
+- JCIM -> Journal of Chemical Information and Modeling
+- JMedChem -> Journal of Medicinal Chemistry
+
+For weekly and monthly radars, run at least one query group for preprints and one query group for journals/publishers. If results are mostly arXiv, explicitly add bioRxiv/ChemRxiv/Nature/ACS/RSC/OUP/Cell queries before final ranking.
 
 ## Exclusion and Downranking
 
