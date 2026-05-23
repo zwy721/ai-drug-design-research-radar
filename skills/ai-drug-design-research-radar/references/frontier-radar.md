@@ -75,6 +75,20 @@ Transfer search phrases:
 - retrieval augmented generation biomedical literature
 - multimodal foundation model molecule protein text
 - long context language model literature review AI4Science
+- machine learning interatomic potential foundation model transfer drug design
+- proteomics machine learning glycopeptide spectrum prediction
+- mass spectrometry foundation model proteomics drug discovery
+- materials foundation model molecular simulation protein ligand
+- graph diffusion realistic molecules chemistry
+
+Adjacent AI4Science transfer phrases:
+
+- glycoproteomics machine learning Nature Machine Intelligence
+- peptide spectrum prediction machine learning Nature Machine Intelligence
+- machine learning interatomic potentials Nature Machine Intelligence
+- molecular simulation foundation model Nature Machine Intelligence
+- catalysts materials foundation model Nature Machine Intelligence
+- autonomous lab chemistry machine learning Nature Machine Intelligence
 
 Source-specific query examples:
 
@@ -90,6 +104,8 @@ Source-specific query examples:
 High-priority journal and publisher query examples:
 
 - Nature Machine Intelligence: `AI drug design foundation model site:nature.com/articles/s42256`
+- Nature Machine Intelligence issue sweep: `site:nature.com/articles/s42256 \"Nature Machine Intelligence\" \"2026\" \"machine learning\"`
+- Nature Machine Intelligence chemistry/protein sweep: `site:nature.com/articles/s42256 molecular OR protein OR peptide OR drug OR chemistry OR glycopeptide OR interatomic`
 - Nature Computational Science: `protein design machine learning site:nature.com/articles/s43588`
 - Nature Communications: `molecular generation drug discovery site:nature.com/articles/s41467`
 - Nature Methods: `protein language model site:nature.com/articles/s41592`
@@ -119,6 +135,14 @@ Common abbreviation expansion:
 - JMedChem -> Journal of Medicinal Chemistry
 
 For weekly and monthly radars, run at least one query group for preprints and one query group for journals/publishers. If results are mostly arXiv, explicitly add bioRxiv/ChemRxiv/Nature/ACS/RSC/OUP/Cell queries before final ranking.
+
+Journal issue sweep rule:
+
+- For high-priority journals such as NMI, NCS, NC, NM, Nature Biotechnology, JCIM, JMedChem, Chemical Science, and Digital Discovery, do not rely only on topical keyword search.
+- First run a broad journal sweep for the time window or recent article IDs, then screen the returned table-of-contents/article list manually.
+- Keep direct drug/protein papers in the main ranked table.
+- Include adjacent AI4Science papers as transfer candidates when they involve proteomics, mass spectrometry, molecular simulation, ML interatomic potentials, materials/catalyst foundation models, graph generation, active learning, or autonomous chemistry labs.
+- Example: a glycopeptide MS/MS model is relevant as a proteomics/drug-discovery evidence-generation tool; an ML interatomic potential paper is relevant as a transferable molecular simulation/foundation-model method even if it is not directly about drugs.
 
 ## Exclusion and Downranking
 
