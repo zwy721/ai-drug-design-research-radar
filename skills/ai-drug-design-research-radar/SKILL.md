@@ -34,9 +34,10 @@ For Reading Queue selection, paper-note generation, or Obsidian daily-journal wr
 4. Prefer primary or near-primary sources: paper pages, official repositories, project pages, benchmark pages, model cards, and dataset pages.
 5. Filter for relevance, freshness, reproducibility, scientific validity, open-source availability, benchmark strength, and plausible biological or chemical impact.
 6. Score candidates using novelty, technical depth, biological/chemical relevance, evidence quality, reproducibility, trend signal, transferability, and user fit.
-7. Produce a compact synthesis first, then deeper notes for top items.
-8. Convert the frontier scan into actionable research ideas: problem, hypothesis, method, datasets, metrics, baselines, risks, and first experiment.
-9. When the user selects papers from a Reading Queue, retrieve primary sources, follow any user-provided Markdown prompt, generate literature notes, and save them to the configured Obsidian daily journal path when requested.
+7. Use the dual-track radar strategy by default: journal papers teach complete research craft, preprints reveal frontier ideas, and adjacent AI4Science papers provide transferable methods.
+8. Produce a compact synthesis first, then deeper notes for top items.
+9. Convert the frontier scan into actionable research ideas by combining journal problem framing, preprint methods, transfer-track techniques, and the user's application setting.
+10. When the user selects papers from a Reading Queue, retrieve primary sources, follow any user-provided Markdown prompt, generate literature notes, and save them to the configured Obsidian daily journal path when requested.
 
 ## Source Priorities
 
@@ -74,10 +75,11 @@ Default to Chinese for summaries, analysis, tables, research ideas, and recommen
 For radar reports, include:
 
 - Executive summary: 3-5 bullets on frontier movement.
-- Ranked table: title/project, source/date, task, data/modality, contribution, code/data status, score, why it matters.
+- Dual-track sections: Journal Track for complete research craft, Preprint Track for frontier ideas, and Transfer Track for adjacent AI4Science methods.
+- Ranked tables with both frontier score and research-craft score where useful.
 - Top picks: 3 deeper analyses with method, experiments, limitations, and extension ideas.
 - AI-transfer notes when general AI papers are included: transferable component, required adaptation, likely datasets/benchmarks, first validation, and risk.
 - Research ideas: 5 concrete ideas with hypothesis, method sketch, datasets, metrics, baselines, risk, and first experiment.
-- Reading queue: essential papers/projects to read next.
+- Reading queue split into Journal Queue and Preprint Queue when both source types are present.
 
 Avoid biomedical overclaiming. Distinguish verified source facts from inference. Flag wet-lab validation, data leakage, benchmark saturation, docking-score artifacts, and assay-transfer risk.

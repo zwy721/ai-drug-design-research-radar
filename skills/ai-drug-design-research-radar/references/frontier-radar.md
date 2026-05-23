@@ -39,6 +39,78 @@ For each transferable AI candidate, write an AI-to-drug-design transfer note:
 - First validation: smallest public dataset or benchmark that can test the transfer.
 - Risk: data leakage, docking artifacts, unrealistic molecules, weak novelty, compute cost, assay mismatch, wet-lab validation gap.
 
+## Dual-Track Radar Strategy
+
+Use a dual-track strategy by default. Do not force journal papers and preprints into a single flat ranking when the user's goal includes both learning how to do complete research and tracking frontier ideas.
+
+### Journal Track: complete research craft
+
+Use peer-reviewed or editorially mature papers to learn how a publishable scientific story is built:
+
+- How the problem is framed.
+- Whether the evidence chain is complete.
+- How benchmarks, ablations, case studies, and validation are organized.
+- How biological or chemical insight is connected to model design.
+- How limitations are handled.
+- Whether the paper is a good template for a high-impact manuscript.
+
+Score journal items with a `research-craft score` from 0-10:
+
+- 9-10: exemplary scientific story; read carefully and imitate structure.
+- 7-8: strong paper with useful evaluation or framing.
+- 5-6: useful background or method detail.
+- below 5: cite only if needed.
+
+### Preprint Track: frontier ideas
+
+Use arXiv, bioRxiv, ChemRxiv, medRxiv, Research Square, OpenReview, and project pages to detect fast-moving ideas:
+
+- New model classes, losses, data recipes, agents, search methods, or benchmarks.
+- Methods that are not fully validated yet but have high upside.
+- Open-source projects that can be reproduced quickly.
+- Obvious weaknesses, missing controls, or extension points.
+- Ideas likely to become mainstream in the next 3-12 months.
+
+Score preprint items with a `frontier score` from 0-10:
+
+- 9-10: urgent frontier idea; reproduce or adapt quickly.
+- 7-8: promising idea with clear follow-up path.
+- 5-6: watchlist or background.
+- below 5: skip unless it fills a gap.
+
+### Transfer Track: adjacent AI4Science methods
+
+Use adjacent AI/AI4Science papers to borrow methods even when they are not directly about drug discovery:
+
+- Proteomics, glycoproteomics, mass spectrometry, and biomarker modeling.
+- ML interatomic potentials, molecular simulation, materials/catalyst foundation models.
+- Autonomous labs, active learning, uncertainty, OOD, and experimental planning.
+- General AI agents, search, test-time scaling, verifiers, and retrieval.
+
+For transfer-track items, require an explicit adaptation path: transferable component, needed changes, candidate drug-discovery task, first validation dataset, and risk.
+
+### Synthesis rule
+
+Generate publishable research ideas by combining:
+
+```text
+journal paper problem framing
++ preprint frontier method
++ transfer-track technique
++ user's target application
+= concrete publishable research idea
+```
+
+Example:
+
+```text
+TxPert's cell-state problem
++ flow-matching molecular generation preprint
++ OOD calibration method
++ cancer transcriptomic reversal task
+= Cell-state-guided molecular generation with calibrated perturbation uncertainty
+```
+
 ## Query Expansion
 
 Core search phrases:
@@ -173,6 +245,11 @@ Score each item from 0-10:
 - Transferability: clear path from broader AI to drug-discovery constraints.
 - User fit: matches requested focus and time window.
 
+When source types are mixed, report two scores instead of one:
+
+- Frontier score: novelty, speed, upside, reproducibility, follow-up potential.
+- Research-craft score: problem framing, evidence chain, validation quality, manuscript/story value.
+
 Interpretation:
 
 - 9-10: read immediately; possible research anchor.
@@ -213,8 +290,14 @@ Weekly takeaways
 - Trend 2
 - Trend 3
 
-Ranked candidates
-| Rank | Title/Project | Source/Date | Task | Data/Modality | Contribution | Code/Data | Score | Why it matters |
+Journal Track: complete research craft
+| Rank | Title | Source/Date | Task | Evidence chain | Code/Data | Research-craft score | What to learn |
+
+Preprint Track: frontier ideas
+| Rank | Title/Project | Source/Date | Task | New idea | Code/Data | Frontier score | Follow-up path |
+
+Transfer Track: adjacent AI4Science methods
+| Rank | Title/Project | Source/Date | Transferable component | Drug-design adaptation | First validation | Risk |
 
 Top 3 deep dives
 1. Title
@@ -240,10 +323,12 @@ AI-to-drug-design transfer notes
    - Datasets/Metrics:
    - Baselines:
    - First experiment:
+   - Source combination: journal framing + preprint idea + transfer technique
 
-Next reading queue
-- Paper/project 1
-- Paper/project 2
+Reading queue
+- Journal Queue: 2-3 papers to read deeply for research craft.
+- Preprint Queue: 5-8 papers/projects to scan or reproduce for frontier ideas.
+- Transfer Queue: 1-3 adjacent methods to adapt.
 ```
 
 For related work, group by method family rather than chronology unless the user asks for historical development.

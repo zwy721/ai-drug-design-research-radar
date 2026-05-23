@@ -4,6 +4,12 @@ Codex skill for tracking recent AI drug design and AI4Science papers, open-sourc
 
 The radar searches beyond arXiv: bioRxiv, medRxiv, ChemRxiv, Research Square, OpenReview, major AI venues, GitHub/Hugging Face, and high-priority journals such as Nature Machine Intelligence, Nature Computational Science, Nature Communications, Nature Methods, Nature Biotechnology, Nature Medicine, Nature Chemical Biology, JCIM, Journal of Medicinal Chemistry, Chemical Science, Digital Discovery, Bioinformatics, NAR, Cell Press journals, PNAS, and PLOS Computational Biology.
 
+By default, reports use a dual-track strategy:
+
+- `Journal Track`: learn complete research craft from mature papers.
+- `Preprint Track`: capture fast-moving frontier ideas.
+- `Transfer Track`: borrow adjacent AI4Science methods and adapt them to drug discovery.
+
 ## Install
 
 Install this skill into Codex from this repository path after the repository is published:
